@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flip Clock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="clock-frame" aria-label="現在時刻">
+    <div id="clock" class="clock" role="timer" aria-live="off" aria-label="時刻を読み込み中">
+      <span class="digit" data-position="0"><img alt=""></span>
+      <span class="digit" data-position="1"><img alt=""></span>
+      <img class="colon" src="characters/colon.png" alt="時">
+      <span class="digit" data-position="2"><img alt=""></span>
+      <span class="digit" data-position="3"><img alt=""></span>
+    </div>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>
